@@ -1,5 +1,7 @@
 # Credit Risk Scoring API
 
+[![CI](https://github.com/anuragsing1h/Credit-Risk-Scoring-API-/actions/workflows/ci.yml/badge.svg)](https://github.com/anuragsing1h/Credit-Risk-Scoring-API-/actions/workflows/ci.yml)
+
 Production-style loan default scoring microservice built with **FastAPI**, **Docker**, **cost-sensitive threshold optimization**, **SHAP explainability**, and **pytest**.
 
 ## Why This Project

@@ -1,7 +1,8 @@
 pandas
 numpy
 scikit-learn
-xgboost
+xgboost==3.4.1; sys_platform != "linux"
+xgboost-cpu==3.4.1; sys_platform == "linux"
 shap
 joblib
 fastapi
